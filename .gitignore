@@ -6,6 +6,7 @@ venv/
 .env
 
 # Data and Artifacts (Binary/Large)
+.kaggle/
 data/raw/
 data/processed/*.npy
 reports/figures/*.png
